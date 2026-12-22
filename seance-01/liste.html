@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Liste des prêts</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-md navbar-dark navbar-labo">
+      <div class="container">
+        <a class="navbar-brand" href="liste.html">Prêt de matériel</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Afficher le menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link active" href="liste.html">Liste</a></li>
+            <li class="nav-item"><a class="nav-link" href="formulaire.html">Nouveau prêt</a></li>          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container my-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+      <h1 class="h3 mb-0">Liste des prêts</h1>
+      <a href="formulaire.html" class="btn btn-success">Nouveau</a>
+    </div>
+
+    <div class="table-responsive">
+      <table class="table table-striped">
+        <thead>
+          <tr>
+            <th>N°</th>
+            <th>Matériel</th>
+            <th>Prêteur</th>
+            <th>Retour prévu</th>
+            <th>Details</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>Microscope</td>
+            <td>Mme Rabe</td>
+            <td>2026-12-15</td>
+            <td><a href="details.html">Voir</a></td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>Balance</td>
+            <td>M. Rasoa</td>
+            <td>2026-12-24</td>
+            <td><a href="details.html">Voir</a></td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>Centrifugeuse</td>
+            <td>Mme Rabe</td>
+            <td>2026-11-27</td>
+            <td><a href="details.html">Voir</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
